@@ -1,0 +1,97 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Navbar Styling */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+  z-index: 1000;
+}
+
+.navbar.scrolled {
+  background: #333;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.1em;
+  position: relative;
+  padding: 5px 0;
+}
+
+/* Hover blinking effect */
+.nav-links a:hover {
+  color: #00f7ff;
+  animation: blink 0.8s infinite alternate;
+}
+
+@keyframes blink {
+  from { text-shadow: 0 0 5px #00f7ff; }
+  to { text-shadow: 0 0 15px #00f7ff; }
+}
+
+/* Sections */
+.home-section {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e90ff, #6a5acd);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.home-section h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.section {
+  height: 100vh;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Different background colors for demo */
+#about { background: #64e04b; }
+#services { background: #64e04b; }
+#portfolio { background: #64e04b;}
+#contact { background: #64e04b;}
